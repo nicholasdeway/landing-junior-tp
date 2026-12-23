@@ -134,10 +134,10 @@ footer{font-size:14.5px;color:#d9cfba}footer p{max-width:none}footer p+p{margin-
 <footer class="band dark" style="padding-block:36px"><div class="in"><p id="vendedor">Vendido por Junior Santos, CPF 430.065.008-06. Endereço: Músico Gilberto Pinto, 123, CEP 13348-656. Suporte: contato@juniorsantosads.com.br</p><p>Caça-Clientes é um produto independente, sem vínculo com a Meta, o WhatsApp ou a Anthropic.</p></div></footer>
 <script>
 {
-  const PIXEL = ""; // número do pixel da Meta, só os números. Vazio = desligado
+  const PIXEL = "1044050674769800"; // número do pixel da Meta, só os números. Vazio = desligado
   // leva para a Kiwify a origem do anúncio (utm_source, utm_campaign...), para saber qual anúncio vendeu
   const b = document.getElementById("comprar"), u = new URL(b.href);
-  new URLSearchParams(location.search).forEach((v, k) => { if (/^(utm_(source|medium|campaign|content|term)|src|sck)$/.test(k)) u.searchParams.set(k, v); });
+  new URLSearchParams(location.search).forEach((v, k) => { if (/^(utm_(source|medium|campaign|content|term)|src|sck|fbclid)$/.test(k)) u.searchParams.set(k, v); });
   b.href = u.href;
   if (/^\d+$/.test(PIXEL)) {
     const q = window.fbq = function () { q.callMethod ? q.callMethod.apply(q, arguments) : q.queue.push(arguments); };
