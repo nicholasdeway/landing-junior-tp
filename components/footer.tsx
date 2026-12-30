@@ -42,11 +42,11 @@ export function Footer() {
           <div className="flex flex-col items-center text-center md:items-start md:text-left space-y-4">
             <a href="#inicio" className="group inline-block">
               <Image
-                src="/images/logo2.png"
+                src="/logo-menu-fundo-escuro.svg"
                 alt="Junior Santos"
-                width={350}
-                height={100}
-                className="h-[78px] w-auto object-contain transition-opacity hover:opacity-85 duration-200"
+                width={2000}
+                height={397}
+                className="h-[50px] w-auto object-contain transition-opacity hover:opacity-85 duration-200"
               />
             </a>
             <p className="text-sm text-muted-foreground leading-relaxed max-w-xs mx-auto md:mx-0">
@@ -110,7 +110,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="flex items-center justify-center md:justify-start gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors duration-200"
                 >
-                  <span className="w-2 h-2 rounded-full bg-[#F2BB16]" />
+                  <span className="w-2 h-2 rounded-full bg-[#FFB400]" />
                   Instagram
                 </a>
               </div>

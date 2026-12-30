@@ -21,9 +21,9 @@ export function Hero() {
           }}
         />
         {/* Glow orbs */}
-        <div className="absolute top-1/4 -left-32 w-96 h-96 bg-[#F2BB16]/8 rounded-full blur-[120px]" />
+        <div className="absolute top-1/4 -left-32 w-96 h-96 bg-[#FFB400]/8 rounded-full blur-[120px]" />
         <div className="absolute top-1/3 right-0 w-80 h-80 bg-[#C99A0E]/8 rounded-full blur-[120px]" />
-        <div className="absolute bottom-0 left-1/3 w-64 h-64 bg-[#F2BB16]/6 rounded-full blur-[100px]" />
+        <div className="absolute bottom-0 left-1/3 w-64 h-64 bg-[#FFB400]/6 rounded-full blur-[100px]" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
@@ -31,8 +31,8 @@ export function Hero() {
           {/* Left content */}
           <div className="space-y-8">
             {/* Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#F2BB16]/30 bg-[#F2BB16]/10 text-[#F2BB16] text-sm font-medium">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#F2BB16] animate-pulse" />
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#FFB400]/30 bg-[#FFB400]/10 text-[#FFB400] text-sm font-medium">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#FFB400] animate-pulse" />
               Especialista em Tráfego Pago
             </div>
 
@@ -50,7 +50,7 @@ export function Hero() {
             <div className="flex flex-wrap items-center gap-6">
               <a
                 href="#contato"
-                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-base font-semibold text-[#121212] bg-[#F2BB16] hover:opacity-90 hover:scale-105 transition-all duration-300 shadow-lg shadow-yellow-400/25"
+                className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full text-base font-semibold text-[#121212] bg-[#FFB400] hover:opacity-90 hover:scale-105 transition-all duration-300 shadow-lg shadow-yellow-400/25"
               >
                 Quero mais clientes
                 <ArrowRight className="w-4 h-4" />

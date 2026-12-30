@@ -7,9 +7,9 @@ const services = [
     icon: Search,
     title: 'Google Ads',
     description: 'Campanhas focadas em gerar vendas e leads qualificados nos momentos certos da jornada de compra.',
-    color: '#F2BB16',
-    bg: 'rgba(242,187,22,0.08)',
-    border: 'rgba(242,187,22,0.25)',
+    color: '#FFB400',
+    bg: 'rgba(255,180,0,0.08)',
+    border: 'rgba(255,180,0,0.25)',
   },
   {
     icon: Megaphone,
@@ -39,9 +39,9 @@ const services = [
     icon: BarChart2,
     title: 'Consultoria',
     description: 'Análise completa da sua estratégia digital com recomendações práticas para escalar seus resultados.',
-    color: '#F2BB16',
-    bg: 'rgba(242,187,22,0.08)',
-    border: 'rgba(242,187,22,0.25)',
+    color: '#FFB400',
+    bg: 'rgba(255,180,0,0.08)',
+    border: 'rgba(255,180,0,0.25)',
   },
   {
     icon: Gauge,
@@ -61,7 +61,7 @@ export function Services() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section header */}
         <div className="text-center mb-16 space-y-3">
-          <p className="text-sm font-medium text-[#F2BB16] uppercase tracking-widest">
+          <p className="text-sm font-medium text-[#FFB400] uppercase tracking-widest">
             Soluções
           </p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-balance">

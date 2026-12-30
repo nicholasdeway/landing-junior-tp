@@ -7,9 +7,9 @@ const promises = [
     title: 'Transparência total',
     description: 'Você acompanha cada resultado das campanhas em tempo real, com clareza sobre onde cada centavo está sendo investido.',
     icon: Eye,
-    color: '#F2BB16',
-    bg: 'rgba(242, 187, 22, 0.05)',
-    border: 'rgba(242, 187, 22, 0.25)'
+    color: '#FFB400',
+    bg: 'rgba(255, 180, 0, 0.05)',
+    border: 'rgba(255, 180, 0, 0.25)'
   },
   {
     title: 'Comunicação rápida',
@@ -43,13 +43,13 @@ export function Testimonials() {
       {/* Background glow effects */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-0 left-1/4 w-72 h-72 bg-[#C99A0E]/5 rounded-full blur-[100px]" />
-        <div className="absolute bottom-0 right-1/4 w-72 h-72 bg-[#F2BB16]/5 rounded-full blur-[100px]" />
+        <div className="absolute bottom-0 right-1/4 w-72 h-72 bg-[#FFB400]/5 rounded-full blur-[100px]" />
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
         <div className="text-center mb-16 space-y-3">
-          <p className="text-sm font-medium text-[#F2BB16] uppercase tracking-widest">
+          <p className="text-sm font-medium text-[#FFB400] uppercase tracking-widest">
             Compromisso
           </p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-balance">

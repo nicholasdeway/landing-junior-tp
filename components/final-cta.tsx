@@ -4,8 +4,8 @@ export function FinalCTA() {
     <section id="contato" className="py-24 relative overflow-hidden">
       {/* Background */}
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#F2BB16]/5 to-transparent" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[400px] bg-[#F2BB16]/8 rounded-full blur-[120px]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#FFB400]/5 to-transparent" />
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[400px] bg-[#FFB400]/8 rounded-full blur-[120px]" />
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[300px] bg-[#C99A0E]/6 rounded-full blur-[100px]" />
         {/* Decorative grid */}
         <div
@@ -20,8 +20,8 @@ export function FinalCTA() {
 
       <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         {/* Badge */}
-        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#F2BB16]/30 bg-[#F2BB16]/10 text-[#F2BB16] text-sm font-medium mb-8">
-          <span className="w-1.5 h-1.5 rounded-full bg-[#F2BB16] animate-pulse" />
+        <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#FFB400]/30 bg-[#FFB400]/10 text-[#FFB400] text-sm font-medium mb-8">
+          <span className="w-1.5 h-1.5 rounded-full bg-[#FFB400] animate-pulse" />
           Atendimento personalizado
         </div>
 
