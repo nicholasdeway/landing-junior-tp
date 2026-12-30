@@ -7,7 +7,7 @@ const steps = [
     title: 'Diagnóstico',
     description:
       'Entendimento completo do seu negócio, público-alvo, concorrência e objetivos. Mapeamos onde você está e onde quer chegar.',
-    color: '#F2BB16',
+    color: '#FFB400',
   },
   {
     number: '02',
@@ -41,7 +41,7 @@ export function Process() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16 space-y-3">
-          <p className="text-sm font-medium text-[#F2BB16] uppercase tracking-widest">
+          <p className="text-sm font-medium text-[#FFB400] uppercase tracking-widest">
             Metodologia
           </p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-balance">
@@ -92,7 +92,7 @@ export function Process() {
         <div className="mt-16 text-center">
           <a
             href="#contato"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-full text-base font-semibold text-[#121212] bg-[#F2BB16] hover:opacity-90 hover:scale-105 transition-all duration-300 shadow-lg shadow-yellow-400/20"
+            className="inline-flex items-center gap-2 px-8 py-4 rounded-full text-base font-semibold text-[#121212] bg-[#FFB400] hover:opacity-90 hover:scale-105 transition-all duration-300 shadow-lg shadow-yellow-400/20"
           >
             Falar com o gestor agora
           </a>

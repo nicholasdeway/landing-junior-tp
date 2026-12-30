@@ -32,13 +32,13 @@ export function FAQ() {
   return (
     <section className="py-24 relative overflow-hidden">
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/2 right-0 w-80 h-80 bg-[#F2BB16]/5 rounded-full blur-[120px]" />
+        <div className="absolute top-1/2 right-0 w-80 h-80 bg-[#FFB400]/5 rounded-full blur-[120px]" />
       </div>
 
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header */}
         <div className="text-center mb-14 space-y-3">
-          <p className="text-sm font-medium text-[#F2BB16] uppercase tracking-widest">
+          <p className="text-sm font-medium text-[#FFB400] uppercase tracking-widest">
             Dúvidas
           </p>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-balance">
@@ -55,7 +55,7 @@ export function FAQ() {
             <div
               key={i}
               className={`rounded-2xl border transition-all duration-300 overflow-hidden ${open === i
-                  ? 'border-[#F2BB16]/30 bg-[#F2BB16]/5'
+                  ? 'border-[#FFB400]/30 bg-[#FFB400]/5'
                   : 'border-white/[0.06] bg-white/[0.02] hover:border-white/15'
                 }`}
             >
@@ -68,7 +68,7 @@ export function FAQ() {
                   {faq.question}
                 </span>
                 <span
-                  className={`flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center transition-all duration-300 ${open === i ? 'bg-[#F2BB16]/20 text-[#F2BB16]' : 'bg-white/[0.06] text-muted-foreground'
+                  className={`flex-shrink-0 w-7 h-7 rounded-full flex items-center justify-center transition-all duration-300 ${open === i ? 'bg-[#FFB400]/20 text-[#FFB400]' : 'bg-white/[0.06] text-muted-foreground'
                     }`}
                 >
                   {open === i ? <Minus className="w-3.5 h-3.5" /> : <Plus className="w-3.5 h-3.5" />}

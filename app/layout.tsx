@@ -14,10 +14,22 @@ export const metadata: Metadata = {
   description:
     'Transforme seu investimento em anúncios em crescimento real. Estratégias de tráfego pago focadas em gerar mais clientes, aumentar vendas e escalar negócios.',
   generator: 'v0.app',
+  metadataBase: new URL('https://www.juniorsantosads.com.br'),
+  openGraph: {
+    images: [{ url: '/imagem-de-compartilhamento.png', width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: ['/imagem-de-compartilhamento.png'],
+  },
   icons: {
-    icon: '/images/logo.png',
-    shortcut: '/images/logo.png',
-    apple: '/images/logo.png',
+    icon: [
+      { url: '/favicon.ico', sizes: '48x48' },
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+      { url: '/favicon-32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/favicon-512.png', sizes: '512x512', type: 'image/png' },
+    ],
+    apple: '/favicon-180-apple.png',
   },
 }
 

@@ -56,11 +56,11 @@ export function Header() {
           {/* Logo */}
           <a href="#inicio" className="flex items-center gap-2 group">
             <Image
-              src="/images/logo2.png"
+              src="/logo-menu-fundo-escuro.svg"
               alt="Junior Santos"
-              width={350}
-              height={100}
-              className="h-[70px] w-auto object-contain transition-opacity hover:opacity-85 duration-200"
+              width={2000}
+              height={397}
+              className="h-[46px] w-auto object-contain transition-opacity hover:opacity-85 duration-200"
               priority
             />
           </a>
@@ -74,7 +74,7 @@ export function Header() {
                 className="text-sm text-muted-foreground hover:text-foreground transition-colors duration-200 relative group"
               >
                 {link.label}
-                <span className="absolute -bottom-0.5 left-0 w-0 h-px bg-[#F2BB16] group-hover:w-full transition-all duration-300" />
+                <span className="absolute -bottom-0.5 left-0 w-0 h-px bg-[#FFB400] group-hover:w-full transition-all duration-300" />
               </a>
             ))}
           </nav>
@@ -83,7 +83,7 @@ export function Header() {
           <div className="hidden md:block">
             <a
               href="#contato"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium text-[#121212] bg-[#F2BB16] hover:opacity-90 hover:scale-105 transition-all duration-300 shadow-lg shadow-yellow-400/20"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium text-[#121212] bg-[#FFB400] hover:opacity-90 hover:scale-105 transition-all duration-300 shadow-lg shadow-yellow-400/20"
             >
               Falar com Especialista
             </a>
@@ -117,7 +117,7 @@ export function Header() {
             <a
               href="#contato"
               onClick={() => setMenuOpen(false)}
-              className="mt-3 inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-medium text-[#121212] bg-[#F2BB16]"
+              className="mt-3 inline-flex items-center justify-center px-5 py-2.5 rounded-full text-sm font-medium text-[#121212] bg-[#FFB400]"
             >
               Falar com Especialista
             </a>
