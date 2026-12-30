@@ -16,11 +16,11 @@ export const metadata: Metadata = {
   generator: 'v0.app',
   metadataBase: new URL('https://www.juniorsantosads.com.br'),
   openGraph: {
-    images: [{ url: '/imagem-de-compartilhamento.png', width: 1200, height: 630 }],
+    images: [{ url: '/compartilhamento-v2.png', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    images: ['/imagem-de-compartilhamento.png'],
+    images: ['/compartilhamento-v2.png'],
   },
   icons: {
     icon: [
